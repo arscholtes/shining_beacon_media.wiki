@@ -1,6 +1,6 @@
 # Teleprompter
 
-_From the [Teleprompter](https://claude.ai/artifact/TPx4ta6CxPGRan7v6f8Ar8) canvas, snapshot `1795492473-48fb`, 45 boards. Written by `scripts/design_wiki.py`; see [all designs](Designs.md)._
+_From the [Teleprompter](https://claude.ai/artifact/TPx4ta6CxPGRan7v6f8Ar8) canvas, snapshot `1795492473-48fb`, 45 boards. Written by `scripts/design_wiki.py`; see [all designs](Designs)._
 
 ## Teleprompter + backdrop
 

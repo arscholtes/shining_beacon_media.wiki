@@ -1,6 +1,6 @@
 # Broadcast: After Hours
 
-_From the [Shining Beacon Media — Website](https://claude.ai/artifact/62XmwwQSMLQFDmrTDRPVau#page-bx-wcl) canvas, snapshot `1796912757-c82f`, 22 boards. Written by `scripts/design_wiki.py`; see [all designs](Designs.md)._
+_From the [Shining Beacon Media — Website](https://claude.ai/artifact/62XmwwQSMLQFDmrTDRPVau#page-bx-wcl) canvas, snapshot `1796912757-c82f`, 22 boards. Written by `scripts/design_wiki.py`; see [all designs](Designs)._
 
 ## After Hours: open, starting soon, set plate, host overlay
 

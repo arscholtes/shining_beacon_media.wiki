@@ -1,6 +1,6 @@
 # Broadcast: system and 3D
 
-_From the [Shining Beacon Media — Website](https://claude.ai/artifact/62XmwwQSMLQFDmrTDRPVau#page-bx) canvas, snapshot `1796912757-c82f`, 15 boards. Written by `scripts/design_wiki.py`; see [all designs](Designs.md)._
+_From the [Shining Beacon Media — Website](https://claude.ai/artifact/62XmwwQSMLQFDmrTDRPVau#page-bx) canvas, snapshot `1796912757-c82f`, 15 boards. Written by `scripts/design_wiki.py`; see [all designs](Designs)._
 
 ## Broadcast system and 3D overlay pieces
 

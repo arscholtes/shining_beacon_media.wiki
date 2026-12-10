@@ -12,17 +12,17 @@ The store holds six shows (`editorial.show`, seeded in `db/schema.sql`). Their s
 
 | Show | Covers | Proposed slot | Rundown | Design |
 |---|---|---|---|---|
-| Yea or Nay | One bill per episode | Tue (House) and Thu (Senate), 7 PM | Built: six segments | [Broadcast: Yea or Nay](Design-bx-yon.md) |
-| The Whip Count | Vote nights, live | Mon 7 PM, and live on major votes | Not yet | [Broadcast: The Whip Count](Design-bx-wc.md), [After Hours](Design-bx-wcl.md) |
-| Faithfully Executed | White House and agencies | Wed 7 PM | Not yet | [Broadcast: Faithfully Executed](Design-bx-fe.md) |
-| So Ordered | The courts | Fri noon, and opinion days | Not yet | [Broadcast: So Ordered](Design-bx-so.md) |
-| The Several States | Statehouses, local, territories | Sat 10 AM | Not yet | [Broadcast: The Several States](Design-bx-ss.md) |
-| In Congress Assembled | History, from the Congressional Wiki | First Sunday, 6 PM | Not yet | [Broadcast: In Congress Assembled](Design-bx-ica.md) |
+| Yea or Nay | One bill per episode | Tue (House) and Thu (Senate), 7 PM | Built: six segments | [Broadcast: Yea or Nay](Design-bx-yon) |
+| The Whip Count | Vote nights, live | Mon 7 PM, and live on major votes | Not yet | [Broadcast: The Whip Count](Design-bx-wc), [After Hours](Design-bx-wcl) |
+| Faithfully Executed | White House and agencies | Wed 7 PM | Not yet | [Broadcast: Faithfully Executed](Design-bx-fe) |
+| So Ordered | The courts | Fri noon, and opinion days | Not yet | [Broadcast: So Ordered](Design-bx-so) |
+| The Several States | Statehouses, local, territories | Sat 10 AM | Not yet | [Broadcast: The Several States](Design-bx-ss) |
+| In Congress Assembled | History, from the Congressional Wiki | First Sunday, 6 PM | Not yet | [Broadcast: In Congress Assembled](Design-bx-ica) |
 
-Two more identities are designed and not in the store: **Among Nations** (world affairs; [design](Design-bx-an.md))
+Two more identities are designed and not in the store: **Among Nations** (world affairs; [design](Design-bx-an))
 and **After Hours**, The Whip Count's late mode after 9:00 PM Eastern on vote nights, with its own segments and a neon
 sign in place of the lamp. Its jokes are about the process and never invented about a person (`docs/BUILD_BRIEF.md`
-§7.4). Each show's identity, lockup and promo are on [Shows](Design-shows.md) and [Brand and system](Design-brand.md).
+§7.4). Each show's identity, lockup and promo are on [Shows](Design-shows) and [Brand and system](Design-brand).
 
 **Yea or Nay's rundown** (`editorial.show_segment`):
 
@@ -140,7 +140,7 @@ The collection's scenes, in show order:
 
 [![The control room: the desk](images/website/ControlRoom.png)](images/website/ControlRoom.png)
 
-Designed on the [Control room](Design-control.md) page and **not built yet**: one desk with an inbox of events, a
+Designed on the [Control room](Design-control) page and **not built yet**: one desk with an inbox of events, a
 rulebook, four lanes (air graphics, host script, website, alerts) and a log, plus what may run by itself and what
 waits for a person, and a phone view for when something waits. The co-host's spec adds a fifth lane, voice.
 
@@ -149,20 +149,20 @@ waits for a person, and a phone view for when something waits. The co-host's spe
 - **Scene sets for every show.** Eight sets of eleven scenes (Open, Soon, Set, Host, Desk, Guest, Sig, Break, End, Thumb
   and a vertical Short), one per show and After Hours, and an election edition of each but Among Nations. Faithfully
   Executed's set adds a 3D logo and 3D models of the three buildings. Only Yea or Nay's six scenes are built.
-  See the Broadcast pages from [Yea or Nay](Design-bx-yon.md) to [After Hours](Design-bx-wcl.md).
-- **The shared broadcast kit** on [Broadcast: system and 3D](Design-bx.md): the frame, lower thirds and run of show,
+  See the Broadcast pages from [Yea or Nay](Design-bx-yon) to [After Hours](Design-bx-wcl).
+- **The shared broadcast kit** on [Broadcast: system and 3D](Design-bx): the frame, lower thirds and run of show,
   the CSS-only 3D pieces (medallion, prism, cube, orbit, drum, flip, sway), the network ident, and stream alerts.
-- **Live states** across the site (an ON AIR lamp, open roll calls glowing) on [Brand and system](Design-brand.md).
+- **Live states** across the site (an ON AIR lamp, open roll calls glowing) on [Brand and system](Design-brand).
   They need a `broadcast` record and a roll call's open and close times, which the store doesn't have yet.
-- **Election night**: the [replayed 2026 election night](Design-replay.md), its big board and the phone view.
+- **Election night**: the [replayed 2026 election night](Design-replay), its big board and the phone view.
 - **An always-on offline stream and replays.** Twitch doesn't support an animated offline banner, so a moving offline
   screen means actually streaming it (per the Dec 8 lighthouse plan). There are no recordings to replay yet.
-- **The streamathon**: post designs on [Streamathon posts](Design-streamathon.md). It's an idea with no date.
+- **The streamathon**: post designs on [Streamathon posts](Design-streamathon). It's an idea with no date.
 
 ## The earlier designs: Teleprompter
 
 Before the shows were named, a separate canvas drew a teleprompter and a first set of show graphics. See
-[Teleprompter](Design-Teleprompter.md):
+[Teleprompter](Design-Teleprompter):
 
 - a dashboard of scripts with a prompter mode, where holding Space records a change note at the line being read;
 - a 1920 by 1080 talk-show backdrop;

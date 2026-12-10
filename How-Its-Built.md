@@ -1,7 +1,7 @@
 # How it's built
 
 The tools, the layout of the repository, where it runs, how it's tested, and how a change gets from an idea to the live
-site. [How it works](How-It-Works.md) says what each part does.
+site. [How it works](How-It-Works) says what each part does.
 
 ## The stack
 
@@ -16,7 +16,7 @@ site. [How it works](How-It-Works.md) says what each part does.
 | The collectors' scheduler | supercronic | v0.2.52, checked against its release checksums in `Dockerfile.production` |
 | Hosting | Fly.io, with Cloudflare in front | see [Hosting](#hosting) |
 | On air | OBS, with the website's `/broadcast` pages as browser sources | OBS 33.0.3 on the Mac, per the Dec 8 lighthouse plan (not checked here) |
-| The co-host | Python, in the separate `becs` repo | Python 3.12, `jsonschema`; see [the co-host](Cohost.md) |
+| The co-host | Python, in the separate `becs` repo | Python 3.12, `jsonschema`; see [the co-host](Cohost) |
 
 The collectors download with the standard library and parse XML with it too. A new dependency needs a stated reason.
 

@@ -1,6 +1,6 @@
 # Congress Watch — 120th Congress seat map
 
-_From the [Congress Watch — 120th Congress seat map](https://claude.ai/artifact/2Gs8NorUbjLSoLnf3a7Qer) canvas, snapshot `1795358256-800f`, 2 boards. Written by `scripts/design_wiki.py`; see [all designs](Designs.md)._
+_From the [Congress Watch — 120th Congress seat map](https://claude.ai/artifact/2Gs8NorUbjLSoLnf3a7Qer) canvas, snapshot `1795358256-800f`, 2 boards. Written by `scripts/design_wiki.py`; see [all designs](Designs)._
 
 ## Dark broadcast-election look: glossy 3D seats, animated reveal, tap a seat for the member card
 

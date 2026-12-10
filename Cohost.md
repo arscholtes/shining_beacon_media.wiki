@@ -6,7 +6,7 @@ today is the part that decides what may be said. **Nothing in it makes a sound y
 
 [![The co-anchor: the avatar, its states and its lower thirds](images/website/CoAnchorAvatar.png)](images/website/CoAnchorAvatar.png)
 
-Its three designs are on the [Broadcast: system and 3D](Design-bx.md) page: the avatar with its states and lower
+Its three designs are on the [Broadcast: system and 3D](Design-bx) page: the avatar with its states and lower
 thirds (`CoAnchorAvatar`), the voice and a test broadcast (`CoAnchorRehearsal`), and the model, the wiring and the
 build spec (`CoAnchorEngine`). The canvas's own build spec is copied here unchanged in
 [canvases/website/coanchor/](canvases/website/coanchor/SPEC.md), with its persona, cue format, voice and settings files.
@@ -100,12 +100,12 @@ On screen the co-anchor is a light, never a face. On the shows it's the **lighth
 when the co-anchor joins (Out to the desk), opens gilt rays while a source is on screen (Shows its source), shuts off
 at once when the host cuts in (Shutters), and flies home when it's done (Home). While the lamp is out of the lantern or
 at the desk, the lower third reads **CO-ANCHOR · AI · MADE BY ANTHROPIC**. Those scenes are built in Shining Beacon's
-website and OBS collection; see [the broadcast system](Broadcast-System.md#the-lighthouse).
+website and OBS collection; see [the broadcast system](Broadcast-System#the-lighthouse).
 
 Today an operator switches those scenes by hand. Nothing yet connects a cue from becs to the lamp.
 
 In the control room's design, the co-host is a fifth lane, `voice`, beside air graphics, the host's script, the website
-and alerts, taking events from the same inbox. The control room isn't built yet. See [Control room](Design-control.md).
+and alerts, taking events from the same inbox. The control room isn't built yet. See [Control room](Design-control).
 
 ## What's planned
 

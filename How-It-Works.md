@@ -1,7 +1,7 @@
 # How it works
 
 Shining Beacon Media in twelve parts, from the public sources to a reader's screen and to air. Each part says what's
-built and what isn't. [How it's built](How-Its-Built.md) covers the tools and the hosting in more detail.
+built and what isn't. [How it's built](How-Its-Built) covers the tools and the hosting in more detail.
 
 ```mermaid
 flowchart LR
@@ -88,7 +88,7 @@ and methods, and the shows. A page whose data isn't loaded yet says so. Copy tha
 page's top story and docket, the explainers, the About page's mission and standards) carries a SAMPLE tag.
 
 Every page in the site map is either built or shows the "not built yet" page. The full list, with what each section
-reads, is on [the website](Website.md) page.
+reads, is on [the website](Website) page.
 
 ## 4. Accounts and the staff side
 
@@ -123,7 +123,7 @@ The Question, Bill Breakdown, The Ledger, For & Against, Where They Stand, Your 
 An episode is drafted, given the documents it shows and up to three key facts per segment, and published by a named
 editor once its video is on YouTube (`scripts/episodes.py`). `scripts/rundown.py` writes the prep sheet for one bill.
 `episodes.py kit` writes the YouTube title, description with chapters, and thumbnail. See
-[the broadcast system](Broadcast-System.md).
+[the broadcast system](Broadcast-System).
 
 ## 7. On-air graphics and OBS
 
@@ -139,7 +139,7 @@ The `becs` repo holds the AI co-anchor. Built: its cue format, a rulebook in cod
 two sentences and 45 words at most, a correction waits for a person, every cue is a rehearsal), and a run that opens by
 saying it's an AI, voices only what passes, and logs every cue. Not built: a model writing its lines (a stand-in reads
 scripted cues), a voice, and hearing the host. On screen it's the lighthouse lamp, with a lower third saying it's an AI.
-See [the co-host](Cohost.md).
+See [the co-host](Cohost).
 
 ## 9. Channels
 
@@ -157,7 +157,7 @@ Two Fly.io apps in Ashburn (`iad`), with Cloudflare in front of every public add
 - The database: Fly's Managed Postgres, Postgres 18.
 
 The live site is open to everyone (`SITE_ACCESS=open`). A request that reaches Fly without going through Cloudflare is
-sent back through it (`SITE_FRONT=cloudflare`). See [How it's built](How-Its-Built.md#hosting).
+sent back through it (`SITE_FRONT=cloudflare`). See [How it's built](How-Its-Built#hosting).
 
 Per the Dec 9 systems overview (not checked here), a second checkout on the Mac also runs the same jobs against a local
 database through Herald, the scheduler.
@@ -176,8 +176,8 @@ database through Herald, the scheduler.
 
 Every screen, show and on-air graphic was designed first on the Shining Beacon Media canvas, a Claude Design artifact.
 It's the source of truth, and `docs/BUILD_BRIEF.md` maps each route to its artboard. Every design is in this wiki;
-see [Home](Home.md).
+see [Home](Home).
 
 The work itself moves through five Claude Code sessions with fixed jobs: **forge** plans and builds to a draft pull
 request, **shepherd** takes it through review, **warden** watches the services and deploys, **pilot** holds the day's
-state, and **mentor** teaches. [How it's built](How-Its-Built.md#how-a-change-moves) has the steps.
+state, and **mentor** teaches. [How it's built](How-Its-Built#how-a-change-moves) has the steps.
