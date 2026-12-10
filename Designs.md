@@ -4,7 +4,7 @@ Every design for Shining Beacon, from the Claude Design canvases. Each page belo
 
 ## Shining Beacon Media — Website
 
-[Open the canvas](https://claude.ai/artifact/62XmwwQSMLQFDmrTDRPVau) · snapshot `1796912757-c82f` · 359 boards
+[Open the canvas](https://claude.ai/artifact/62XmwwQSMLQFDmrTDRPVau) · snapshot `1796937169-4f74` · 360 boards
 
 - [Website: Home and shared pieces](Design-site) · 18 boards
 - [Website: The Floor](Design-web-floor) · 24 boards
@@ -22,7 +22,7 @@ Every design for Shining Beacon, from the Claude Design canvases. Each page belo
 - [Shows](Design-shows) · 23 boards
 - [Brand and system](Design-brand) · 16 boards
 - [Sign-in, onboarding, errors](Design-flows) · 6 boards
-- [Broadcast: system and 3D](Design-bx) · 15 boards
+- [Broadcast: system and 3D](Design-bx) · 16 boards
 - [Broadcast: Yea or Nay](Design-bx-yon) · 22 boards
 - [Broadcast: The Whip Count](Design-bx-wc) · 22 boards
 - [Broadcast: Faithfully Executed](Design-bx-fe) · 26 boards
@@ -35,13 +35,13 @@ Every design for Shining Beacon, from the Claude Design canvases. Each page belo
 
 Files in the canvas's folders:
 
-- [coanchor/SPEC.md](https://github.com/arscholtes/shining_beacon_media/blob/0ff6b278b249eafe1509190601ef2b07e9e9f198/docs/wiki/canvases/website/coanchor/SPEC.md)
-- [coanchor/config.json](https://github.com/arscholtes/shining_beacon_media/blob/0ff6b278b249eafe1509190601ef2b07e9e9f198/docs/wiki/canvases/website/coanchor/config.json)
-- [coanchor/cues.schema.json](https://github.com/arscholtes/shining_beacon_media/blob/0ff6b278b249eafe1509190601ef2b07e9e9f198/docs/wiki/canvases/website/coanchor/cues.schema.json)
-- [coanchor/persona.md](https://github.com/arscholtes/shining_beacon_media/blob/0ff6b278b249eafe1509190601ef2b07e9e9f198/docs/wiki/canvases/website/coanchor/persona.md)
-- [coanchor/rundown.test.json](https://github.com/arscholtes/shining_beacon_media/blob/0ff6b278b249eafe1509190601ef2b07e9e9f198/docs/wiki/canvases/website/coanchor/rundown.test.json)
-- [coanchor/voice.json](https://github.com/arscholtes/shining_beacon_media/blob/0ff6b278b249eafe1509190601ef2b07e9e9f198/docs/wiki/canvases/website/coanchor/voice.json)
-- [lighthouse/moves.json](https://github.com/arscholtes/shining_beacon_media/blob/0ff6b278b249eafe1509190601ef2b07e9e9f198/docs/wiki/canvases/website/lighthouse/moves.json)
+- [coanchor/SPEC.md](https://github.com/arscholtes/shining_beacon_media/blob/5ac7be74377eeba15c1e7bcd7429d5e83d2560a7/docs/wiki/canvases/website/coanchor/SPEC.md)
+- [coanchor/config.json](https://github.com/arscholtes/shining_beacon_media/blob/5ac7be74377eeba15c1e7bcd7429d5e83d2560a7/docs/wiki/canvases/website/coanchor/config.json)
+- [coanchor/cues.schema.json](https://github.com/arscholtes/shining_beacon_media/blob/5ac7be74377eeba15c1e7bcd7429d5e83d2560a7/docs/wiki/canvases/website/coanchor/cues.schema.json)
+- [coanchor/persona.md](https://github.com/arscholtes/shining_beacon_media/blob/5ac7be74377eeba15c1e7bcd7429d5e83d2560a7/docs/wiki/canvases/website/coanchor/persona.md)
+- [coanchor/rundown.test.json](https://github.com/arscholtes/shining_beacon_media/blob/5ac7be74377eeba15c1e7bcd7429d5e83d2560a7/docs/wiki/canvases/website/coanchor/rundown.test.json)
+- [coanchor/voice.json](https://github.com/arscholtes/shining_beacon_media/blob/5ac7be74377eeba15c1e7bcd7429d5e83d2560a7/docs/wiki/canvases/website/coanchor/voice.json)
+- [lighthouse/moves.json](https://github.com/arscholtes/shining_beacon_media/blob/5ac7be74377eeba15c1e7bcd7429d5e83d2560a7/docs/wiki/canvases/website/lighthouse/moves.json)
 
 ## Teleprompter
 
