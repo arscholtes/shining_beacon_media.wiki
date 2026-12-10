@@ -36,12 +36,12 @@ Every design for Shining Beacon, from the Claude Design canvases. Each page belo
 Files in the canvas's folders:
 
 - [coanchor/SPEC.md](https://github.com/arscholtes/shining_beacon_media/blob/0ff6b278b249eafe1509190601ef2b07e9e9f198/docs/wiki/canvases/website/coanchor/SPEC.md)
-- [coanchor/config.json](canvases/website/coanchor/config.json)
-- [coanchor/cues.schema.json](canvases/website/coanchor/cues.schema.json)
+- [coanchor/config.json](https://github.com/arscholtes/shining_beacon_media/blob/0ff6b278b249eafe1509190601ef2b07e9e9f198/docs/wiki/canvases/website/coanchor/config.json)
+- [coanchor/cues.schema.json](https://github.com/arscholtes/shining_beacon_media/blob/0ff6b278b249eafe1509190601ef2b07e9e9f198/docs/wiki/canvases/website/coanchor/cues.schema.json)
 - [coanchor/persona.md](https://github.com/arscholtes/shining_beacon_media/blob/0ff6b278b249eafe1509190601ef2b07e9e9f198/docs/wiki/canvases/website/coanchor/persona.md)
-- [coanchor/rundown.test.json](canvases/website/coanchor/rundown.test.json)
-- [coanchor/voice.json](canvases/website/coanchor/voice.json)
-- [lighthouse/moves.json](canvases/website/lighthouse/moves.json)
+- [coanchor/rundown.test.json](https://github.com/arscholtes/shining_beacon_media/blob/0ff6b278b249eafe1509190601ef2b07e9e9f198/docs/wiki/canvases/website/coanchor/rundown.test.json)
+- [coanchor/voice.json](https://github.com/arscholtes/shining_beacon_media/blob/0ff6b278b249eafe1509190601ef2b07e9e9f198/docs/wiki/canvases/website/coanchor/voice.json)
+- [lighthouse/moves.json](https://github.com/arscholtes/shining_beacon_media/blob/0ff6b278b249eafe1509190601ef2b07e9e9f198/docs/wiki/canvases/website/lighthouse/moves.json)
 
 ## Teleprompter
 
