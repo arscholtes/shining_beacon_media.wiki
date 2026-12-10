@@ -93,7 +93,7 @@ How the pieces are set up:
   `crontab` file, on Eastern time. It checks it can open the store (`scripts/check_store.py`) before the scheduler starts.
 - **Both apps** use the database's direct address. The pooled address refuses the startup settings each one sends (a
   10-second statement timeout for the site, a search path for the collectors).
-- **Election nights** have their own runbook, [docs/ELECTION_NIGHT.md](../ELECTION_NIGHT.md): no deploys from noon
+- **Election nights** have their own runbook, [docs/ELECTION_NIGHT.md](https://github.com/arscholtes/shining_beacon_media/blob/main/docs/ELECTION_NIGHT.md): no deploys from noon
   Eastern on election day to noon the next day, and what to scale up, in what order, at what cost. It says none of it
   has been done yet.
 

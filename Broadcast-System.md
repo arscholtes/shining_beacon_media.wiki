@@ -38,7 +38,7 @@ sign in place of the lamp. Its jokes are about the process and never invented ab
 ## Episodes
 
 An episode is written through `sbm_data/editorial.py` with `scripts/episodes.py`. Its rules are in
-[SCHEMA.md](../../SCHEMA.md#an-episode), each one a test in `tests/test_episodes.py`:
+[SCHEMA.md](https://github.com/arscholtes/shining_beacon_media/blob/main/SCHEMA.md#an-episode), each one a test in `tests/test_episodes.py`:
 
 1. It's a draft until a named editor publishes it, and a draft never appears on the site.
 2. Publishing needs the editor's name, the video's YouTube id, and at least one source.

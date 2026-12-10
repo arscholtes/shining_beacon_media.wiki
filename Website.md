@@ -91,4 +91,4 @@ or one anybody would guess for that reader, and stored as a scrypt hash), and th
 typed it, so a staff address never has a password and never signs in with one. Every refused sign-in gets the same
 message. No mail is sent yet, so there's no password reset.
 
-The rules are in `web/CLAUDE.md` under Accounts, and the tables in [SCHEMA.md](../../SCHEMA.md) under `reader`.
+The rules are in `web/CLAUDE.md` under Accounts, and the tables in [SCHEMA.md](https://github.com/arscholtes/shining_beacon_media/blob/main/SCHEMA.md) under `reader`.

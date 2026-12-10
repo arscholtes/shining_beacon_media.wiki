@@ -39,13 +39,13 @@ One Postgres database holds everything, in three schemas sorted by who owns them
 | `editorial` | What Shining Beacon's own people write: the review queue, stated positions, the feed of events, corrections, episodes, topics, shows | No. No build drops or rewrites it |
 | `reader` | Readers' accounts: email, password hash, sessions, passkeys, districts, follows, alert choices | No. Owned by the website alone |
 
-What's loaded (from the [README](../../README.md)): every jurisdiction from the country down to 1,831 cities, every
+What's loaded (from the [README](https://github.com/arscholtes/shining_beacon_media/blob/main/README.md)): every jurisdiction from the country down to 1,831 cities, every
 member of Congress since 1789, presidents and vice presidents, state legislators, governors, mayors, the Supreme Court,
 committees, and the members-elect of the 120th Congress. Bills, actions and cosponsors from 2003 on come from GovInfo.
 Roll calls come from the House Clerk (2003 on), the Senate (1989 on) and Voteview (back to 1789).
 
 Some tables exist but nothing fills them yet: elections, executive actions, agency rules, court cases, nominations,
-campaign money and social posts. Every table, its key and its writer are in [SCHEMA.md](../../SCHEMA.md).
+campaign money and social posts. Every table, its key and its writer are in [SCHEMA.md](https://github.com/arscholtes/shining_beacon_media/blob/main/SCHEMA.md).
 
 **One owner per fact.** Each table has exactly one writer. The website reads `public_record` and `editorial` and never
 writes them; the collectors never touch `reader`.
@@ -106,7 +106,7 @@ reads; it doesn't write.
   its source link, plus every member's answer. It's the only source of facts a writer has.
 - **The writers**: ten Claude Code agents (`.claude/agents/writer-*.md`), each writing in the habits of mind of a
   historical writer: Franklin, Lincoln, Wells, Twain, Douglass, Bly, Madison, Addams, Muir and Whitman. They share one set
-  of rules ([docs/writers/rules.md](../writers/rules.md)): every number, date, name and quotation comes from the sheet;
+  of rules ([docs/writers/rules.md](https://github.com/arscholtes/shining_beacon_media/blob/main/docs/writers/rules.md)): every number, date, name and quotation comes from the sheet;
   no guessing at motives; no advice on how to vote; no praise or blame for a side.
 - **The checker** (`writers.check`): plain code, no model. It fails closed: any number, date, name or quotation it can't
   find on the sheet is a problem, and the writer rewrites.
