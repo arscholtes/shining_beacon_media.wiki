@@ -9,7 +9,7 @@ today is the part that decides what may be said. **Nothing in it makes a sound y
 Its three designs are on the [Broadcast: system and 3D](Design-bx) page: the avatar with its states and lower
 thirds (`CoAnchorAvatar`), the voice and a test broadcast (`CoAnchorRehearsal`), and the model, the wiring and the
 build spec (`CoAnchorEngine`). The canvas's own build spec is copied here unchanged in
-[canvases/website/coanchor/](canvases/website/coanchor/SPEC.md), with its persona, cue format, voice and settings files.
+[canvases/website/coanchor/](https://github.com/arscholtes/shining_beacon_media/blob/0ff6b278b249eafe1509190601ef2b07e9e9f198/docs/wiki/canvases/website/coanchor/SPEC.md), with its persona, cue format, voice and settings files.
 
 ## What's built and what isn't
 
